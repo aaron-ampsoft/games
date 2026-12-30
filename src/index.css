@@ -1,0 +1,5 @@
+@import './shared/styles/globals.css';
+
+.text-link {
+  @apply text-accent-primary underline-offset-4 hover:underline
+}
