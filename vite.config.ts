@@ -10,6 +10,7 @@ export default defineConfig({
     react(),
     tailwindcss(),
   ],
+  base: '/games/',
   test: {
     globals: true,
     environment: 'jsdom',
